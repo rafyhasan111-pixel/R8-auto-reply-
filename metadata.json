@@ -1,0 +1,6 @@
+{
+  "name": "MsgAutoReply",
+  "description": "Automatic default reply assistant for Messenger and Facebook notifications on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

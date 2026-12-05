@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">MsgAutoReply</string>
+    <string name="notification_service_label">MsgAutoReply Listener</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_fb_web">FB ID</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_setup">Setup</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Auto-Reply Engine</string>
+    <string name="status_active">Auto-Reply Active</string>
+    <string name="status_paused">Auto-Reply Paused</string>
+    <string name="status_needs_access">Setup Required</string>
+    <string name="status_desc_active">Replying automatically to incoming messages based on your active mode.</string>
+    <string name="status_desc_paused">Enable the switch to start sending your default reply automatically.</string>
+    <string name="status_desc_needs_access">Connect a Facebook Page API in Setup (standalone) or grant Notification Access.</string>
+    <string name="master_toggle_label">Auto-Reply</string>
+
+    <!-- In-App Facebook Web Session -->
+    <string name="fb_web_logged_in">FB ID Active in App</string>
+    <string name="fb_web_not_logged_in">Not Logged In Yet</string>
+    <string name="fb_web_notice_title">In-App Facebook ID Session</string>
+    <string name="fb_web_notice_body">Your Facebook ID stays signed in strictly inside this app without Messenger or Facebook installed. Note: Meta restricts silent background bots on personal profiles (which can lock accounts); for 100% standalone background auto-reply with zero external apps, connect a Facebook Page Token in Setup.</string>
+
+    <!-- Account Card -->
+    <string name="fb_account_section_title">In-App Facebook &amp; Page Status</string>
+    <string name="fb_account_installed">Installed &amp; Ready</string>
+    <string name="fb_account_not_installed">Not Installed</string>
+    <string name="fb_account_note_label">Active Facebook Account Label (Optional)</string>
+    <string name="fb_account_note_placeholder">e.g. Personal ID or Shop Page</string>
+    <string name="open_messenger_button">Open App</string>
+    <string name="open_in_app_fb_button">FB Login</string>
+    <string name="fb_login_tip">Log into your Facebook ID inside the FB ID tab, or connect a Facebook Page API for standalone background auto-replies.</string>
+
+    <!-- Default Reply -->
+    <string name="default_reply_title">Default Auto-Reply</string>
+    <string name="default_reply_subtitle">Sent automatically whenever someone messages you and no keyword rule matches.</string>
+    <string name="default_reply_placeholder">Write your default reply message…</string>
+    <string name="save_reply_button">Save Reply</string>
+    <string name="saved_confirmation">Default reply saved</string>
+    <string name="quick_presets_label">Quick Presets</string>
+    <string name="preset_busy">Thanks for your message! I am currently busy and will reply as soon as I am free.</string>
+    <string name="preset_banglish">Assalamu Alaikum! Ekhon ektu busy achi, free hoye apnake reply dichi.</string>
+    <string name="preset_shop">Hello! Thank you for contacting us. Please share your query and we will respond shortly.</string>
+    <string name="preset_away">I am away from my phone right now. Your message is important—I will get back to you soon!</string>
+
+    <!-- Cooldown & Filters -->
+    <string name="smart_controls_title">Smart Controls</string>
+    <string name="cooldown_label">Reply Cooldown per Sender</string>
+    <string name="ignore_groups_label">Ignore Group Chats</string>
+    <string name="ignore_groups_desc">Skip auto-replies in multi-person group threads</string>
+    <string name="target_apps_title">Monitored External Apps (Optional)</string>
+    <string name="app_messenger">Messenger</string>
+    <string name="app_messenger_lite">Messenger Lite</string>
+    <string name="app_facebook">Facebook</string>
+
+    <!-- Test Mode -->
+    <string name="test_card_title">Test Auto-Reply Pipeline</string>
+    <string name="test_card_desc">Send a simulated incoming chat notification with inline Reply action to verify your default message and rules.</string>
+    <string name="test_sender_placeholder">Sender name (e.g. Rahim)</string>
+    <string name="test_message_placeholder">Incoming message (e.g. Kemon acho?)</string>
+    <string name="send_test_button">Simulate Incoming Message</string>
+    <string name="test_channel_name">Incoming Message Test</string>
+    <string name="test_channel_desc">Used to verify auto-reply notifications locally</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_title">Keyword Rules</string>
+    <string name="rules_subtitle">Send tailored replies for specific words, or fall back to your default reply.</string>
+    <string name="add_rule_button">Add Rule</string>
+    <string name="rule_keyword_label">When message contains</string>
+    <string name="rule_keyword_placeholder">e.g. price, location, hello</string>
+    <string name="rule_reply_label">Auto-reply with</string>
+    <string name="rule_reply_placeholder">Reply message for this keyword…</string>
+    <string name="rule_match_exact">Exact match</string>
+    <string name="rule_match_contains">Contains keyword</string>
+    <string name="rules_empty_title">No keyword rules yet</string>
+    <string name="rules_empty_desc">Your Default Auto-Reply handles every message. Add a keyword rule for special triggers like price or address.</string>
+    <string name="delete_rule_cd">Delete rule</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="create_rule_button">Create Rule</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">Reply Activity</string>
+    <string name="logs_subtitle">Recent incoming messages and sent auto-replies</string>
+    <string name="clear_logs_button">Clear All</string>
+    <string name="logs_empty_title">No auto-replies sent yet</string>
+    <string name="logs_empty_desc">Once Page API or Notification Access is active, every answered message appears here.</string>
+    <string name="logs_stat_total">Total Replied</string>
+    <string name="logs_stat_today">Today</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">Setup &amp; Connection</string>
+    <string name="setup_subtitle">Choose standalone in-app mode (no Messenger needed) or external Notification mode.</string>
+    <string name="page_api_title">Standalone Page Auto-Reply (No External App)</string>
+    <string name="page_api_desc">Connect a Facebook Page ID &amp; Page Access Token from Meta Developers so this app auto-replies directly in the background without Messenger or Facebook installed.</string>
+    <string name="step_1_title">Grant Notification Access (For Personal Messenger)</string>
+    <string name="step_1_desc">Optional: Required only if you want auto-replies via installed Messenger/Facebook notifications.</string>
+    <string name="step_1_action">Open Notification Access</string>
+    <string name="step_1_done">Granted</string>
+    <string name="step_2_title">Allow App Notifications</string>
+    <string name="step_2_desc">Required on Android 13+ for the background service indicator and local reply test simulator.</string>
+    <string name="step_2_action">Allow Notifications</string>
+    <string name="step_3_title">Optional External Facebook Apps</string>
+    <string name="step_3_desc">If you prefer using Messenger on this device instead of Page API, keep your ID logged in there.</string>
+    <string name="how_it_works_title">About Personal ID vs Page Auto-Reply</string>
+    <string name="how_it_works_body">You can keep your personal Facebook ID signed in inside the FB ID tab with zero other apps installed. However, Meta only provides an official background auto-reply API for Facebook Pages (Page Access Token); personal accounts can only auto-reply via Android notification replies or manual viewing inside the FB ID tab.</string>
+</resources>
